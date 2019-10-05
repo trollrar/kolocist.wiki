@@ -1,0 +1,1 @@
+https://docs.nativescript.org/angular/tooling/angular-cli
